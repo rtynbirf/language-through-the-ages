@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/language-through-the-ages"><img src="banner.png" width="100%" alt="language-through-the-ages — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/language-through-the-ages@main/repo-muse.svg" width="100%" alt="Муза language-through-the-ages: мастерская ВАВИЛОН · СТРОКИ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 48 | 6 | 78 | 2026-11-28 | 1 |
+| 53 | 9 | 92 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# language-through-the-ages
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/language-through-the-ages"><img src="banner.png" width="100%" alt="language-through-the-ages — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # language-through-the-ages
 
